@@ -2,31 +2,31 @@
 
 ## Import the files.
 ### Import the required packages and load the data using pandas data frame
-![a](https://github.com/gowtham304/python/blob/master/ICP5/Documnetation/loading%20data.png)
+![a](https://github.com/gowtham304/python/blob/master/ICP5/Documnetation/task%201/loading%20data.png)
 
 ### Loading train csv file to data.
-![s](https://github.com/gowtham304/python/blob/master/ICP5/Documnetation/train%20file%20loading.png)
+![s](https://github.com/gowtham304/python/blob/master/ICP5/Documnetation/task%201/train%20file%20loading.png)
 
 ### Printing Data size before deleting outliers.
-![d](https://github.com/gowtham304/python/blob/master/ICP5/Documnetation/p%20before.png)
+![s](https://github.com/gowtham304/python/blob/master/ICP5/Documnetation/task%201/p%20before.png)
 
 ### Scatter plot before deleting outliers.
 ![a](https://github.com/gowtham304/python/blob/master/ICP5/Documnetation/task%201/plot%20before.png)
 ### output
-![f](https://github.com/gowtham304/python/blob/master/ICP5/Documnetation/before%20output.png)
+![s](https://github.com/gowtham304/python/blob/master/ICP5/Documnetation/task%201/before%20output.png)
 
 ### Manipulating the Data.
-![h](https://github.com/gowtham304/python/blob/master/ICP5/Documnetation/modification.png)
+![s](https://github.com/gowtham304/python/blob/master/ICP5/Documnetation/task%201/modification.png)
 
 ### Printing Data size after deleting outliers.
 ![a](https://github.com/gowtham304/python/blob/master/ICP5/Documnetation/task%201/print%20after.png)
 
 
 ### Scatter plot after deleting outliers.
-![d](https://github.com/gowtham304/python/blob/master/ICP5/Documnetation/plot%20after.png)
+![d](https://github.com/gowtham304/python/blob/master/ICP5/Documnetation/task%201/plot%20after.png)
 
 ### output
-![i](https://github.com/gowtham304/python/blob/master/ICP5/Documnetation/after%20output.png)
+![sd](https://github.com/gowtham304/python/blob/master/ICP5/Documnetation/task%201/after%20output.png)
 
 ### Task 2. Create Multiple Regression for the “wine quality” dataset. In this data set “quality” is the target label.Evaluate the model using RMSE and R2 score.
 
