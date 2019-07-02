@@ -1,11 +1,15 @@
 # Assignment 1
 ## TASK 1 -To create a dictionary with keys as names and values as list of (subjects, marks)in sorted order.
+### We have created two methods the first method creates a dictionary and the second method gives the desired output by sorting the values base on marks.
 ![int](https://github.com/gowtham304/python/blob/master/assignment%201/1%20task/1.input.png)
 ### Output is sorted by the marks.
 ![out](https://github.com/gowtham304/python/blob/master/assignment%201/1%20task/1.output.png)
+### This task gives insights into using dictionary,tuples and formatting them.
 
 
 ## TASK 2- Given a string  "pwwkew", find the longest sub strings without repeating characters along with the length as a tuple.
+## In this task we have created two different lists one for the sake of comparision.The second array is used to store all the non repeating substring.Then we have created an new array subset which just stores the values of largest length.
+### It is then formatted to give the output in desired way.
 ![int](https://github.com/gowtham304/python/blob/master/assignment%201/2%20task/2.input.png)
 ### output:
 ![out ](https://github.com/gowtham304/python/blob/master/assignment%201/2%20task/2.output.png)
@@ -26,6 +30,9 @@
 ![4](https://github.com/gowtham304/python/blob/master/assignment%201/3%20task/properties.png)
 ### Output:
 ![4](https://github.com/gowtham304/python/blob/master/assignment%201/3%20task/3.output.png)
+## Summary:
+* We have created different classes and some of the classes inherit the super class which may be multiple.
+* Th constructur of the child class can always call parent class to get its attribute.Through the above Implementations we have used  inheritence properties.
 
 ## TASK 4- Create Multiple Regression and Evaluate the model using RMSE and R2.
 ### importing packages
@@ -66,6 +73,9 @@
 ### RMSE on train set
 ![25](https://github.com/gowtham304/python/blob/master/assignment%201/task%204/25.png)
 ![26](https://github.com/gowtham304/python/blob/master/assignment%201/task%204/026.png)
+* # Summary:
+* Through various examples we have shown various was of EDA data.
+* By using label encoder and one hot encoding(in a lament way it has one hot bit and remaining as normal bits for a given feature or class based on context) 
 
 
 ## TASK 5- Perform exploratory data analysis on the data set and apply the three classification algorithms Naïve Baye’s, SVM and KNN .
