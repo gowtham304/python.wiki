@@ -124,9 +124,25 @@ Importing the Database
 
 
 
-
-
-
-
 ### Question 6: Implement the image classification with CNN model.
 ### Solution:
+
+Import the required libraries
+
+![1](https://github.com/gowtham304/python/blob/master/assignment2/6/1.PNG)
+
+Loading the Data and Analyzing
+
+![1](https://github.com/gowtham304/python/blob/master/assignment2/6/2.PNG)
+![1](https://github.com/gowtham304/python/blob/master/assignment2/6/3.PNG)
+![1](https://github.com/gowtham304/python/blob/master/assignment2/6/4.PNG)
+
+Build the model
+
+![1](https://github.com/gowtham304/python/blob/master/assignment2/6/5.PNG)
+
+Analyzing the Model
+
+![1](https://github.com/gowtham304/python/blob/master/assignment2/6/6.PNG)
+![1](https://github.com/gowtham304/python/blob/master/assignment2/6/7.PNG)
+![1](https://github.com/gowtham304/python/blob/master/assignment2/6/8.PNG)
