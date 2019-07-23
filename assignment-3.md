@@ -87,10 +87,14 @@ There is large difference in accuracy and also performance of a model when we no
 ### Question 3: Implement the text classification with CNN modelon Spam text classification dataset or Reuters dataset.
 ### Solution-3:
 
-Import the required libraries
+Here we are importing the required libraries
 ![1](https://github.com/gowtham304/python/blob/master/assignment2/3/1.PNG)
 
-Importing the Database
+Here we are importing the spam data set by using Latin-1 as encoder and we are taking the required columns. Next we cleaned the data set and we tokenize the required columns 
+
+Then using sequential API we build a neural network and and we are adding some neural layers using activation function as relu and then softmax and we predicted the accuracy and loss
+
+Then we plotted the graph in the tensor board. And we used label encoder to we encoded the spam and ham in column category as '1' or '0' and then we used 7 epochs and predicted the score and we get the accuracy as 98.15%
 
 ![2](https://github.com/gowtham304/python/blob/master/assignment2/3/2.PNG)
 
@@ -119,9 +123,11 @@ Importing the Database
 
 ### Question 5: Compare the results of CNN and LSTM models, for the text classification and describe, which model is best for the text classification based on your results.
 
+The CNN LSTM architecture involves using Convolutional Neural Network (CNN) layers for feature extraction on input data combined with LSTMs to support sequence prediction.
 
+When CNN is used with LSTM on text data it has knowledge on the given window. so, it could predict better than CNN.
 
-
+So, CNN with LSTM has more accuracy than CNN.
 
 
 ### Question 6: Implement the image classification with CNN model.
