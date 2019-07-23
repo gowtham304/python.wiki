@@ -1,10 +1,10 @@
-### LAB ID-1
-1. Sai krishna - 7
-2. Kranthi kiran vanga- 41
+### LAB ID-
+1. Sai krishna Chilukuri - 7
+2. Kranthi Kiran Reddy Vanga- 41
 3. Gowtham varma vegesna - 42
 
 
-### Question 1: Implement the LinearRegressionwith anydata set of your choiceexcept the datasets being discussed in the classor source code :
+### Question 1: Implement the Linear Regression with anydata set of your choiceexcept the datasets being discussed in the classor source code :
 1. Show the graph in TensorBoard
 2. Plot the loss and then change the below parameter and report your view how the resultchangesin each case.
 2.1. Learning rate
